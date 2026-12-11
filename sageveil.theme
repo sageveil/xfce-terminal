@@ -1,6 +1,12 @@
 [Scheme]
 Name=Sageveil
 ColorCursor=#A8AFA6
+ColorCursorForeground=#0F120F
+ColorCursorUseDefault=FALSE
+ColorSelection=#A8AFA6
+ColorSelectionBackground=#262E27
+ColorSelectionUseDefault=FALSE
+TabActivityColor=#A09360
 ColorForeground=#A8AFA6
 ColorBackground=#0F120F
-ColorPalette=#0F120F;#9A6B6B;#90976B;#A09360;#8A8493;#876f7f;#7C9173;#A8AFA6;#262F26;#B08585;#959878;#BCAE76;#A39DAC;#947e8d;#94A58A;#c3cdc0
+ColorPalette=#0F120F;#A07868;#7F8660;#A09360;#929087;#927D8F;#9D8B73;#A8AFA6;#6F7B6F;#B88E7B;#838A6B;#BCAE76;#ADAAA0;#998498;#B8A388;#C3CDC0
